@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVEA — Premium Digital Studio</title>
+  <meta name="description" content="NOVEA is an award-winning digital studio crafting brands, websites and experiences that move people." />
+  <meta property="og:title" content="NOVEA — Premium Digital Studio" />
+  <meta property="og:description" content="We design & build premium digital experiences." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follow" id="cursorFollow"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <span class="preloader__logo">NOVEA</span>
+      <div class="preloader__bar"><span id="preBar"></span></div>
+      <span class="preloader__count" id="preCount">0%</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo">NOVEA<span>.</span></a>
+      <nav class="nav__links">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">Studio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="nav__cta">Let's Talk</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Fullscreen overlay menu -->
+  <div class="menu-overlay" id="menuOverlay">
+    <nav class="menu-overlay__links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">Studio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-overlay__meta">
+      <p>hello@novea.studio</p>
+      <p>Mumbai · Dubai · Remote</p>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grad"></div>
+    <div class="noise"></div>
+    <div class="container hero__inner">
+      <p class="hero__eyebrow" data-reveal>✦ Award-winning digital studio</p>
+      <h1 class="hero__title">
+        <span class="line" data-split>WE BUILD</span>
+        <span class="line accent" data-split>DIGITAL</span>
+        <span class="line" data-split>EXPERIENCES</span>
+      </h1>
+      <div class="hero__foot">
+        <p class="hero__sub" data-reveal>Branding · Web Design · Development · Motion. We turn ambitious ideas into premium products the world remembers.</p>
+        <a href="#work" class="btn btn--primary" data-reveal><span>View our work</span><i>→</i></a>
+      </div>
+    </div>
+    <div class="hero__scroll">Scroll <span></span></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>BRANDING ✦ WEB DESIGN ✦ DEVELOPMENT ✦ MOTION ✦ STRATEGY ✦ UI/UX ✦ 3D ✦ </span>
+      <span>BRANDING ✦ WEB DESIGN ✦ DEVELOPMENT ✦ MOTION ✦ STRATEGY ✦ UI/UX ✦ 3D ✦ </span>
+    </div>
+  </div>
+
+  <!-- INTRO / stats -->
+  <section class="intro">
+    <div class="container intro__grid">
+      <h2 class="intro__text" data-reveal>
+        A boutique studio obsessed with <em>craft</em>. We partner with brands that refuse to look ordinary — shipping work that's beautiful, fast, and unforgettable.
+      </h2>
+      <div class="intro__stats">
+        <div class="stat"><span class="stat__num" data-count="180">0</span><span class="stat__plus">+</span><p>Projects shipped</p></div>
+        <div class="stat"><span class="stat__num" data-count="14">0</span><span class="stat__plus">+</span><p>Awards won</p></div>
+        <div class="stat"><span class="stat__num" data-count="98">0</span><span class="stat__plus">%</span><p>Client retention</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / portfolio -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-head__label">✦ Selected Work</p>
+        <h2 class="section-head__title" data-reveal>Projects we're proud of</h2>
+      </div>
+      <div class="work__grid">
+        <a class="work-card" data-tilt href="#">
+          <div class="work-card__img" style="background-image:url('https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="work-card__body"><span class="work-card__cat">Fintech · Web</span><h3>Aether Bank</h3><i>→</i></div>
+        </a>
+        <a class="work-card" data-tilt href="#">
+          <div class="work-card__img" style="background-image:url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="work-card__body"><span class="work-card__cat">E-commerce · Brand</span><h3>Lumen Store</h3><i>→</i></div>
+        </a>
+        <a class="work-card" data-tilt href="#">
+          <div class="work-card__img" style="background-image:url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="work-card__body"><span class="work-card__cat">3D · Motion</span><h3>Nova Labs</h3><i>→</i></div>
+        </a>
+        <a class="work-card" data-tilt href="#">
+          <div class="work-card__img" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="work-card__body"><span class="work-card__cat">SaaS · Product</span><h3>Orbit CRM</h3><i>→</i></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="noise"></div>
+    <div class="container">
+      <div class="section-head section-head--light">
+        <p class="section-head__label">✦ What we do</p>
+        <h2 class="section-head__title" data-reveal>Services built to impress</h2>
+      </div>
+      <div class="services__list">
+        <div class="service" data-reveal>
+          <span class="service__no">01</span>
+          <h3>Brand Identity</h3>
+          <p>Logos, systems & guidelines that give your business a voice people trust and remember.</p>
+        </div>
+        <div class="service" data-reveal>
+          <span class="service__no">02</span>
+          <h3>Web Design</h3>
+          <p>Pixel-perfect, conversion-focused designs crafted around your users and your goals.</p>
+        </div>
+        <div class="service" data-reveal>
+          <span class="service__no">03</span>
+          <h3>Development</h3>
+          <p>Blazing-fast, responsive, SEO-ready builds — hand-coded for performance and polish.</p>
+        </div>
+        <div class="service" data-reveal>
+          <span class="service__no">04</span>
+          <h3>Motion & 3D</h3>
+          <p>Scroll animations, micro-interactions and 3D that make your product feel alive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / marquee image band -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__media" data-tilt>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop" alt="Studio team" />
+      </div>
+      <div class="about__content">
+        <p class="section-head__label">✦ The Studio</p>
+        <h2 data-reveal>We're a small team of designers, developers & storytellers.</h2>
+        <p class="about__p" data-reveal>Since day one, our mission has been simple: make digital work that feels premium and performs even better. No templates, no shortcuts — just thoughtful design and clean code, delivered on time.</p>
+        <ul class="about__ticks">
+          <li>Senior team, direct communication</li>
+          <li>Fixed scope, fixed timeline</li>
+          <li>Post-launch support included</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testi">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-head__label">✦ Kind words</p>
+        <h2 class="section-head__title" data-reveal>Loved by founders</h2>
+      </div>
+      <div class="swiper testiSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide testi-card">
+            <p>"NOVEA delivered a website that made our competitors jealous. Sales up 40% in two months."</p>
+            <div class="testi-card__by"><strong>Riya Malhotra</strong><span>CEO, Lumen Store</span></div>
+          </div>
+          <div class="swiper-slide testi-card">
+            <p>"The most professional team we've worked with. Every detail was pixel-perfect and on time."</p>
+            <div class="testi-card__by"><strong>Arjun Nair</strong><span>Founder, Orbit CRM</span></div>
+          </div>
+          <div class="swiper-slide testi-card">
+            <p>"They didn't just build a site — they built our brand. Absolutely premium from start to finish."</p>
+            <div class="testi-card__by"><strong>Sara Khan</strong><span>CMO, Aether Bank</span></div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-head__label">✦ Packages</p>
+        <h2 class="section-head__title" data-reveal>Simple, honest pricing</h2>
+      </div>
+      <div class="pricing__grid">
+        <div class="price-card" data-reveal>
+          <h3>Starter</h3><p class="price-card__price">₹25k</p>
+          <p class="price-card__desc">Landing page for new brands.</p>
+          <ul><li>1 page, fully responsive</li><li>Custom design</li><li>Basic animations</li><li>Delivery in 5 days</li></ul>
+          <a href="#contact" class="btn btn--ghost"><span>Choose</span></a>
+        </div>
+        <div class="price-card price-card--featured" data-reveal>
+          <span class="price-card__tag">Most popular</span>
+          <h3>Business</h3><p class="price-card__price">₹75k</p>
+          <p class="price-card__desc">Full multi-page premium site.</p>
+          <ul><li>Up to 6 pages</li><li>Premium animations</li><li>CMS + SEO setup</li><li>2 revision rounds</li></ul>
+          <a href="#contact" class="btn btn--primary"><span>Choose</span><i>→</i></a>
+        </div>
+        <div class="price-card" data-reveal>
+          <h3>Custom</h3><p class="price-card__price">Let's talk</p>
+          <p class="price-card__desc">Web apps & large builds.</p>
+          <ul><li>Bespoke scope</li><li>3D / motion</li><li>Integrations</li><li>Dedicated support</li></ul>
+          <a href="#contact" class="btn btn--ghost"><span>Enquire</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="noise"></div>
+    <div class="container cta__inner">
+      <p class="section-head__label">✦ Start a project</p>
+      <h2 class="cta__title" data-split-lines>Let's build something premium together.</h2>
+      <a href="mailto:hello@novea.studio" class="btn btn--light btn--big"><span>hello@novea.studio</span><i>→</i></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><a href="#home" class="nav__logo">NOVEA<span>.</span></a><p>Premium digital studio crafting brands & experiences.</p></div>
+      <div class="footer__cols">
+        <div><h4>Menu</h4><a href="#work">Work</a><a href="#services">Services</a><a href="#about">Studio</a><a href="#pricing">Pricing</a></div>
+        <div><h4>Social</h4><a href="#">Instagram</a><a href="#">Dribbble</a><a href="#">LinkedIn</a><a href="#">Behance</a></div>
+        <div><h4>Say hi</h4><a href="mailto:hello@novea.studio">hello@novea.studio</a><a href="#">+91 98765 43210</a></div>
+      </div>
+    </div>
+    <div class="container footer__bottom"><span>© 2026 NOVEA Studio. All rights reserved.</span><span>Crafted with ✦ by Adarsh's Assistant</span></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
